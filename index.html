@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Navigator - Your Gateway to AI Tools</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h1>🤖 AI Navigator</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Discover the Best AI Tools</h2>
+                <p>Curated collection of artificial intelligence tools and resources to boost your productivity</p>
+                <input type="text" id="searchInput" class="search-box" placeholder="Search AI tools...">
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="categories">
+            <h2>Browse by Category</h2>
+            <div class="category-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="writing">Writing</button>
+                <button class="filter-btn" data-filter="image">Image Generation</button>
+                <button class="filter-btn" data-filter="code">Code</button>
+                <button class="filter-btn" data-filter="productivity">Productivity</button>
+            </div>
+
+            <div class="tools-grid" id="toolsGrid">
+                <!-- Tools will be dynamically loaded here -->
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2>About AI Navigator</h2>
+            <p>AI Navigator is your comprehensive guide to the best artificial intelligence tools available. We curate and review the latest AI technologies to help you find the perfect solution for your needs.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 AI Navigator. All rights reserved.</p>
+        <p>Last updated: July 2026</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
